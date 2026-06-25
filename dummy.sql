@@ -1,1 +1,1 @@
-Select * from sample_table
+Select * from customer
